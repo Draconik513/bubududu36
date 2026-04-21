@@ -6,18 +6,21 @@ const SpecialWishes = ({ isIOS }) => {
   const [showHeart, setShowHeart] = useState(false);
 
   const wishes = `
-Sayangku 💖, hari ini adalah momen yang paling indah karena hari ini kamu lahir ke dunia 🎉. Aku ingin berdoa agar kamu selalu dalam lindungan Tuhan 🙏, diberi kesehatan 💪, kekuatan 🛡️, dan kebahagiaan yang tiada akhir 🌈✨.
+HAPPY BIRTHDAY SAYANGGG 🎉🎂❤️
 
-Aku tahu hidup tidak selalu mudah 🌧️, tapi aku ingin kamu tahu bahwa kamu tidak sendiri 🤝. Aku akan selalu mendukungmu 💞, menyemangati kamu 💫, dan menjadi pundakmu saat kamu lelah 😔➡️💆‍♀️.
+HARI NI HARI PALING SPECIAL SEBAB HARI NI LAH HARI SAYANG DILAHIRKAN KE DUNIA NI 🥺✨ DAN BABY BERSYUKUR SANGAT SEBAB DALAM BERIBU ORANG, BABY DAPAT KENAL DAN SAYANG KAT SAYANG 💖
 
-Semoga setiap langkahmu penuh keberkahan 🕌, dan setiap impianmu satu per satu menjadi kenyataan 🌠. Kamu punya hati yang tulus 💓, senyum yang menenangkan 😊, dan jiwa yang cantik luar dalam 🌹. Dunia butuh lebih banyak orang sepertimu 🌍❤️.
+BABY NAK CAKAP YANG BABY BETUL-BETUL SAYANG KAT SAYANG, BUKAN SEKADAR HARI NI JE TAPI SETIAP HARI 😘 TERIMA KASIH SEBAB SENTIASA ADA, FAHAM BABY, DAN TAK PERNAH PENAT LAYAN BABY WALAU APA PUN JADI 🤍
 
-Aku ingin kamu tahu bahwa aku percaya padamu sepenuhnya 🙌. Kamu kuat 💥, kamu hebat 🦋, dan kamu pantas mendapatkan yang terbaik 🏆. Jangan pernah ragukan dirimu sendiri 🙅‍♀️, karena kamu adalah cahaya dalam hidup banyak orang 🌟, termasuk hidupku 💘.
+WALAUPUN KITA SEKARANG LDR, BABY PERCAYA SEMUA NI HANYA SEMENTARA 🥺 SATU HARI NANTI, BILA MASANYA TIBA, KITA AKAN DISATUKAN 🤲 BABY NAK HIDUP DENGAN SAYANG, JALAN SAMA-SAMA, TEMPUH SEMUA FASA HIDUP BERSAMA, SUSAH SENANG KITA HADAP DUA-DUA 💑
 
-Jika suatu hari kamu merasa ragu atau takut 😟, ingatlah doaku ini: Semoga kamu selalu dikelilingi orang-orang baik 👨‍👩‍👧‍👦, rezeki yang cukup 💰, dan cinta yang tulus dari semua arah 💗. Termasuk dariku 🫶.
+BABY NAK JADI SUAMI SAYANG, DAN BABY NAK SAYANG JADI ISTERI BABY 🥹💍 BABY NAK BINA MASA DEPAN BERSAMA SAYANG, PERGI BERCUTI SAMA-SAMA, CIPTA KENANGAN INDAH, KETAWA SAMA-SAMA, MENANGIS PUN SAMA-SAMA… SEMUA DENGAN SAYANG JE ❤️
 
-Aku cinta kamu ❤️, dan akan selalu mencintaimu 💍.
+BABY DOAKAN SAYANG SENTIASA SIHAT, PANJANG UMUR, MURAH REZEKI, DAN DIPERMUDAHKAN SEMUA URUSAN 🌹 SEMOGA APA YANG SAYANG IMPIKAN SEMUA JADI KENYATAAN ✨
 
+INGAT TAU SAYANG, TAK KIRA APA JADI, BABY AKAN SENTIASA ADA UNTUK SAYANG 🤍 BABY TAKKAN LEPASKAN SAYANG 💞 I LOVE YOU SO MUCH SAYANGGGG 😘🔥
+
+ENJOY YOUR DAY SAYANG 🎁 JANGAN LUPA BABY SELALU ADA DALAM HATI SAYANG 💕
   `;
 
   return (
@@ -87,7 +90,7 @@ Aku cinta kamu ❤️, dan akan selalu mencintaimu 💍.
               >
                 <div className="text-[12rem] select-none text-center">❤️</div>
                 <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-white text-3xl font-bold drop-shadow-lg">
-                  Zainab 💖
+                  Siti 💖
                 </div>
                 <div className="text-white text-lg text-center mt-4">
                   My Heart Belongs to you, Honey🥹

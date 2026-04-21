@@ -21,7 +21,7 @@ const HomePage = ({ isIOS }) => {
         >
           <p className="text-lg text-pink-600 pt-4">Untuk yang tersayang</p>
           <h1 className="text-4xl font-extrabold bg-gradient-to-r from-pink-600 via-pink-400 to-purple-500 text-transparent bg-clip-text drop-shadow-md">
-            Zainab
+            Siti
           </h1>
         </motion.div>
 
@@ -60,14 +60,22 @@ const HomePage = ({ isIOS }) => {
           <h2 className="text-3xl font-bold text-pink-600">
             Selamat Ulang Tahun Sayang!
           </h2>
-          <p className="text-xl text-pink-600">🎉 9 april 2026 🎉</p>
+          <p className="text-xl text-pink-600">🎉 23 April 2005 🎉</p>
 
           <div className="mt-8 p-4 bg-white/80 backdrop-blur-sm rounded-lg max-w-md mx-auto border border-pink-200">
             <p className="text-pink-800 italic">
-              "Untuk pacarku yang tercinta, di hari spesialmu ini aku ingin mengucapkan terima kasih telah bersamaku sampai saat ini. Setiap detik bersamamu adalah anugerah" 
+              "UNTUK SAYANG YANG BABY CINTA SEPENUH HATI, DI HARI ISTIMEWA
+              SAYANG NI BABY NAK CAKAP… TERIMA KASIH SEBAB HADIR DALAM HIDUP
+              BABY DAN JADI KEBAHAGIAAN BABY SETIAP HARI 🥺💖 WALAUPUN KITA
+              SEKARANG LDR, BABY PERCAYA SUATU HARI NANTI KITA AKAN DISATUKAN,
+              JALAN SAMA-SAMA, HADAP SEMUA SUSAH SENANG BERSAMA 🤍 SETIAP MOMEN
+              DENGAN SAYANG ADALAH ANUGERAH YANG BABY PALING HARGAI ❤️ BABY
+              HARAP HUBUNGAN KITA AKAN TERUS KUAT, DAN SATU HARI NANTI SAYANG
+              AKAN JADI ISTERI BABY, DAN BABY AKAN JADI SUAMI SAYANG 🥹💍 I LOVE
+              YOU SO MUCH SAYANG… SELAMAT HARI LAHIR ❤️"
             </p>
             <p className="mt-4 text-right text-pink-600 font-medium">
-              - didik
+              - BABY 🫶
             </p>
           </div>
         </motion.div>

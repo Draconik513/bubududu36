@@ -35,33 +35,65 @@ const Memories = ({ isIOS }) => {
 
           <div className="text-left text-pink-800 space-y-4 leading-relaxed">
             <p>
-              💌 <strong>Maaf ya, Sayang...</strong>
+              💌 <strong>SAYANG… 🥺🤍</strong>
             </p>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1, delay: 0.6 }}
             >
-              Maaf kalau selama ini aku pernah cuek 😞, terlalu sibuk 😔, atau
-              kurang peka sama perasaanmu 😢. Maaf kalau kadang aku bikin kamu
-              kecewa, salah paham, atau merasa sendiri 😓. Aku gak pernah
-              berniat nyakitin kamu 🥺. Semua itu karena aku manusia biasa yang
-              masih belajar mencintaimu dengan lebih baik 🤍.
+              SEMPENA HARI SPECIAL SAYANG NI, BABY NAK MINTA MAAF DARI HATI YANG
+              PALING DALAM 💔 KALAU SEPANJANG KITA BERSAMA, BABY PERNAH SAKITKAN
+              HATI SAYANG, BUAT SAYANG KECEWA, ATAU BUAT SAYANG MENANGIS 😔
             </motion.p>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1, delay: 1.2 }}
             >
-              Terima kasih sudah sabar, sudah tetap di sini 🫶. Aku akan terus
-              belajar jadi lebih baik lagi... untuk kamu 💗
+              BABY TAHU BABY TAK SEMPURNA, ADA MASA BABY SALAH FAHAM, ADA MASA
+              BABY TAK JAGA HATI SAYANG BETUL-BETUL… DAN BABY BETUL-BETUL
+              MENYESAL UNTUK SEMUA TU 🥺
             </motion.p>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1, delay: 1.8 }}
             >
-              🙏🏻 Maaf ya, dan makasih karena kamu tetap percaya sama aku.
+              TERIMA KASIH SEBAB SAYANG MASIH BERTAHAN DENGAN BABY, MASIH SABAR,
+              MASIH PILIH BABY WALAUPUN ADA MASA BABY TAK JADI YANG TERBAIK 💖
+            </motion.p>
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 1, delay: 1.8 }}
+            >
+              BABY JANJI AKAN USAHA JADI LEBIH BAIK UNTUK SAYANG, JAGA HATI
+              SAYANG LEBIH LAGI, DAN TAK NAK ULANG BALIK KESILAPAN YANG SAMA 🤍
+            </motion.p>
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 1, delay: 1.8 }}
+            >
+              BABY SAYANG SAYANG SANGAT-SANGAT… DAN BABY TAK NAK KEHILANGAN
+              SAYANG 😢
+            </motion.p>
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 1, delay: 1.8 }}
+            >
+              HARAP SAYANG BOLEH MAAFKAN BABY DAN KITA BOLEH TERUS KUAT
+              SAMA-SAMA, TEMPUH SEMUA DENGAN HATI YANG LEBIH IKHLAS DAN MATANG
+              💑
+            </motion.p>
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 1, delay: 1.8 }}
+            >
+              I’M SORRY SAYANG… AND I LOVE YOU SO MUCH ❤️
             </motion.p>
           </div>
         </motion.div>
